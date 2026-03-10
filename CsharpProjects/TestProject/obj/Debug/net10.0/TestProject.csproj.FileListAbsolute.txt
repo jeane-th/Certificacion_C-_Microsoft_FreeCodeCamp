@@ -1,0 +1,15 @@
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.exe
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.deps.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.runtimeconfig.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.pdb
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfoInputs.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfo.cs
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.csproj.CoreCompileInputs.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.sourcelink.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\refint\TestProject.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.pdb
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\TestProject\obj\Debug\net10.0\ref\TestProject.dll

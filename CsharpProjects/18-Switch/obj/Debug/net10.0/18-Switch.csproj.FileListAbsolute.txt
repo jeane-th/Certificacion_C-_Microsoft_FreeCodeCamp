@@ -1,0 +1,15 @@
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\bin\Debug\net10.0\18-Switch.exe
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\bin\Debug\net10.0\18-Switch.deps.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\bin\Debug\net10.0\18-Switch.runtimeconfig.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\bin\Debug\net10.0\18-Switch.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\bin\Debug\net10.0\18-Switch.pdb
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.AssemblyInfoInputs.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.AssemblyInfo.cs
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.csproj.CoreCompileInputs.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.sourcelink.json
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\refint\18-Switch.dll
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.pdb
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\18-Switch.genruntimeconfig.cache
+E:\PROGRAMACION\Certificacion_C-_Microsoft_FreeCodeCamp\CsharpProjects\18-Switch\obj\Debug\net10.0\ref\18-Switch.dll
